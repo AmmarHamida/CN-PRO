@@ -1,4 +1,4 @@
-# Campus Network Design | Cisco Packet Tracer
+# Computer Network Design | Cisco Packet Tracer
 
 Computer Networks mini project (ELE 251), supervised by Dr. Ahmed Magdy.
 A network simulation for the Faculty of Engineering buildings.
